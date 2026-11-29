@@ -323,7 +323,7 @@ const TEAM_SCHEDULES = [
       { week: 10, opponent: "Arizona State", location: "vs", teamScore: 38, opponentScore: 8 },
       { week: 11, opponent: "Arizona", location: "at", teamScore: 47, opponentScore: 6 },
       { week: 12, note: "BYE" },
-      { week: 13, opponent: "TCU", location: "at" },
+      { week: 13, opponent: "TCU", location: "at", teamScore: 42, opponentScore: 14 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
     ],

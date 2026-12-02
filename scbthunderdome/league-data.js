@@ -48,10 +48,10 @@ const SEASON = {
   // archive if that's ever turned on here.
   year: 2027,
 
-  currentWeek: 13,
-  statusLine: "WEEK 13",
-  nextAdvanceAt: "2026-12-01T23:00:00-05:00",
-  nextAdvance: "Tuesday, December 1st — 11:00 PM EST",
+  currentWeek: 15,
+  statusLine: "WEEK 15 (CHAMPIONSHIPS)",
+  nextAdvanceAt: "2026-12-05T23:00:00-05:00",
+  nextAdvance: "Saturday, December 5th — 11:00 PM EST",
 };
 
 /* ------------------------------------------------------------

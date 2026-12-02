@@ -50,8 +50,8 @@ const SEASON = {
 
   currentWeek: 15,
   statusLine: "WEEK 15 (CHAMPIONSHIPS)",
-  nextAdvanceAt: "2026-12-05T23:00:00-05:00",
-  nextAdvance: "Saturday, December 5th — 11:00 PM EST",
+  nextAdvanceAt: "2026-12-04T23:00:00-05:00",
+  nextAdvance: "Friday, December 4th — 11:00 PM EST",
 };
 
 /* ------------------------------------------------------------

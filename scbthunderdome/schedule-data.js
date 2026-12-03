@@ -473,7 +473,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Boise State", location: "vs", teamScore: 24, opponentScore: 21 },
       { week: 13, opponent: "Colorado State", location: "vs", teamScore: 21, opponentScore: 32 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Colorado State", location: "at", neutral: true, title: "Pac-12 Championship", round: "ccg" },
+      { week: 15, opponent: "Colorado State", location: "at", neutral: true, title: "Pac-12 Championship", round: "ccg", teamScore: 23, opponentScore: 13 },
     ],
   },
 ];

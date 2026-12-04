@@ -303,7 +303,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "TCU", location: "vs", teamScore: 35, opponentScore: 14 },
       { week: 13, opponent: "BYU", location: "at", teamScore: 34, opponentScore: 6 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Oklahoma State", location: "at", neutral: true, title: "Big 12 Championship", round: "ccg" },
+      { week: 15, opponent: "Oklahoma State", location: "at", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 7, opponentScore: 52 },
     ],
   },
   {
@@ -347,7 +347,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Iowa State", location: "vs", teamScore: 31, opponentScore: 10 },
       { week: 13, opponent: "Kansas", location: "at", teamScore: 38, opponentScore: 32 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Colorado", location: "vs", neutral: true, title: "Big 12 Championship", round: "ccg" },
+      { week: 15, opponent: "Colorado", location: "vs", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 52, opponentScore: 7 },
     ],
   },
 
@@ -374,7 +374,7 @@ const TEAM_SCHEDULES = [
       { week: 12, note: "BYE" },
       { week: 13, opponent: "Minnesota", location: "at", teamScore: 28, opponentScore: 7 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "UCLA", location: "at", neutral: true, title: "Big Ten Championship", round: "ccg" },
+      { week: 15, opponent: "UCLA", location: "at", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 41, opponentScore: 31 },
     ],
   },
   {
@@ -400,7 +400,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Rutgers", location: "vs", teamScore: 70, opponentScore: 24 },
       { week: 13, opponent: "USC", location: "at", teamScore: 59, opponentScore: 10 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Wisconsin", location: "vs", neutral: true, title: "Big Ten Championship", round: "ccg" },
+      { week: 15, opponent: "Wisconsin", location: "vs", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 31, opponentScore: 41 },
     ],
   },
 

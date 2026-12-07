@@ -122,6 +122,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Kentucky", location: "at", teamScore: 41, opponentScore: 14 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "SMU", location: "at", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 7, opponentScore: 56 },
+      { week: 16, opponent: "Memphis", location: "vs", round: "cfp-r1" },
     ],
   },
   {
@@ -257,7 +258,8 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Mississippi State", location: "at", teamScore: 56, opponentScore: 39 },
       { week: 13, opponent: "Clemson", location: "vs", teamScore: 29, opponentScore: 17 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Oklahoma", location: "vs", neutral: true, title: "SEC Championship", round: "ccg" },
+      { week: 15, opponent: "Oklahoma", location: "vs", neutral: true, title: "SEC Championship", round: "ccg", teamScore: 7, opponentScore: 35 },
+      { week: 16, opponent: "Notre Dame", location: "vs", round: "cfp-r1" },
     ],
   },
 
@@ -282,6 +284,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Arizona", location: "vs", teamScore: 10, opponentScore: 7 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 16, opponent: "Oklahoma", location: "at", round: "cfp-r1" },
     ],
   },
   {
@@ -304,6 +307,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "BYU", location: "at", teamScore: 34, opponentScore: 6 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Oklahoma State", location: "at", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 7, opponentScore: 52 },
+      { week: 16, opponent: "Houston", location: "at", round: "cfp-r1" },
     ],
   },
   {
@@ -326,6 +330,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "TCU", location: "at", teamScore: 42, opponentScore: 14 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 16, opponent: "Colorado", location: "vs", round: "cfp-r1" },
     ],
   },
   {
@@ -425,7 +430,8 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Temple", location: "at", teamScore: 16, opponentScore: 22 },
       { week: 13, opponent: "Rice", location: "vs", teamScore: 38, opponentScore: 17 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Memphis", location: "vs", neutral: true, title: "American Championship", round: "ccg" },
+      { week: 15, opponent: "Memphis", location: "vs", neutral: true, title: "American Championship", round: "ccg", teamScore: 31, opponentScore: 24 },
+      { week: 16, opponent: "Arkansas State", location: "vs", neutral: true, title: "Myrtle Beach Bowl", round: "bowl-w1" },
     ],
   },
 
@@ -450,7 +456,8 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Tulsa", location: "vs", teamScore: 38, opponentScore: 24 },
       { week: 13, opponent: "Navy", location: "at", teamScore: 31, opponentScore: 14 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Tulane", location: "at", neutral: true, title: "American Championship", round: "ccg" },
+      { week: 15, opponent: "Tulane", location: "at", neutral: true, title: "American Championship", round: "ccg", teamScore: 24, opponentScore: 31 },
+      { week: 16, opponent: "Louisville", location: "at", round: "cfp-r1" },
     ],
   },
   {
@@ -474,6 +481,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Colorado State", location: "vs", teamScore: 21, opponentScore: 32 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Colorado State", location: "at", neutral: true, title: "Pac-12 Championship", round: "ccg", teamScore: 23, opponentScore: 13 },
+      { week: 16, opponent: "UConn", location: "at", neutral: true, title: "Alamo Bowl", round: "bowl-w1" },
     ],
   },
 ];

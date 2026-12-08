@@ -284,7 +284,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Arizona", location: "vs", teamScore: 10, opponentScore: 7 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
-      { week: 16, opponent: "Oklahoma", location: "at", round: "cfp-r1" },
+      { week: 16, opponent: "Oklahoma", location: "at", round: "cfp-r1", teamScore: 28, opponentScore: 42 },
     ],
   },
   {

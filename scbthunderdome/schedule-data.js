@@ -145,6 +145,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Duke", location: "at", teamScore: 69, opponentScore: 7 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Louisville", location: "vs", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 56, opponentScore: 7 },
+      { week: 17, opponent: "Oklahoma", location: "vs", neutral: true, title: "Peach", round: "cfp-qf" },
     ],
   },
   {

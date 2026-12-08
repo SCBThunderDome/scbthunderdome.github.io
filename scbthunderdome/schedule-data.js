@@ -431,7 +431,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Rice", location: "vs", teamScore: 38, opponentScore: 17 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Memphis", location: "vs", neutral: true, title: "American Championship", round: "ccg", teamScore: 31, opponentScore: 24 },
-      { week: 16, opponent: "Arkansas State", location: "vs", neutral: true, title: "Myrtle Beach Bowl", round: "bowl-w1" },
+      { week: 16, opponent: "Arkansas State", location: "vs", neutral: true, title: "Myrtle Beach Bowl", round: "bowl-w1", teamScore: 27, opponentScore: 24 },
     ],
   },
 
@@ -481,7 +481,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Colorado State", location: "vs", teamScore: 21, opponentScore: 32 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Colorado State", location: "at", neutral: true, title: "Pac-12 Championship", round: "ccg", teamScore: 23, opponentScore: 13 },
-      { week: 16, opponent: "UConn", location: "at", neutral: true, title: "Alamo Bowl", round: "bowl-w1" },
+      { week: 16, opponent: "UConn", location: "at", neutral: true, title: "Alamo Bowl", round: "bowl-w1", teamScore: 52, opponentScore: 7 },
     ],
   },
 ];

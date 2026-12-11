@@ -308,7 +308,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "BYU", location: "at", teamScore: 34, opponentScore: 6 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Oklahoma State", location: "at", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 7, opponentScore: 52 },
-      { week: 16, opponent: "Houston", location: "at", round: "cfp-r1" },
+      { week: 16, opponent: "Houston", location: "at", round: "cfp-r1", teamScore: 14, opponentScore: 35 },
     ],
   },
   {
@@ -331,7 +331,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "TCU", location: "at", teamScore: 42, opponentScore: 14 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
-      { week: 16, opponent: "Colorado", location: "vs", round: "cfp-r1" },
+      { week: 16, opponent: "Colorado", location: "vs", round: "cfp-r1", teamScore: 35, opponentScore: 14 },
     ],
   },
   {

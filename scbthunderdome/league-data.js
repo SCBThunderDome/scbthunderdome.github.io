@@ -50,8 +50,8 @@ const SEASON = {
 
   currentWeek: 17,
   statusLine: "BOWL WEEK 2 (CFP QUARTERFINALS)",
-  nextAdvanceAt: "2026-12-12T23:00:00-05:00",
-  nextAdvance: "Saturday, December 12th — 11:00 PM EST",
+  nextAdvanceAt: "2026-12-14T23:00:00-05:00",
+  nextAdvance: "Monday, December 14th — 11:00 PM EST",
 };
 
 /* ------------------------------------------------------------

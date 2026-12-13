@@ -333,7 +333,7 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
       { week: 16, opponent: "Colorado", location: "vs", round: "cfp-r1", teamScore: 35, opponentScore: 14 },
-      { week: 17, opponent: "Wisconsin", location: "at", neutral: true, title: "Rose", round: "cfp-qf" },
+      { week: 17, opponent: "Wisconsin", location: "at", neutral: true, title: "Rose", round: "cfp-qf", teamScore: 14, opponentScore: 42 },
     ],
   },
   {
@@ -384,7 +384,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Minnesota", location: "at", teamScore: 28, opponentScore: 7 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "UCLA", location: "at", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 41, opponentScore: 31 },
-      { week: 17, opponent: "Houston", location: "vs", neutral: true, title: "Rose", round: "cfp-qf" },
+      { week: 17, opponent: "Houston", location: "vs", neutral: true, title: "Rose", round: "cfp-qf", teamScore: 42, opponentScore: 14 },
     ],
   },
   {

@@ -147,6 +147,7 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Louisville", location: "vs", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 56, opponentScore: 7 },
       { week: 17, opponent: "Oklahoma", location: "vs", neutral: true, title: "Peach", round: "cfp-qf", teamScore: 59, opponentScore: 24 },
+      { week: 18, opponent: "UCLA", location: "vs", neutral: true, round: "cfp-sf" },
     ],
   },
   {
@@ -412,6 +413,7 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Wisconsin", location: "vs", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 31, opponentScore: 41 },
       { week: 17, opponent: "Louisville", location: "vs", neutral: true, title: "Fiesta", round: "cfp-qf", teamScore: 55, opponentScore: 21, sim: true },
+      { week: 18, opponent: "SMU", location: "at", neutral: true, round: "cfp-sf" },
     ],
   },
 

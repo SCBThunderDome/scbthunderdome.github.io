@@ -357,7 +357,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Kansas", location: "at", teamScore: 38, opponentScore: 32 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Colorado", location: "vs", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 52, opponentScore: 7 },
-      { week: 17, opponent: "Notre Dame", location: "vs", neutral: true, title: "Sugar", round: "cfp-qf" },
+      { week: 17, opponent: "Notre Dame", location: "vs", neutral: true, title: "Sugar", round: "cfp-qf", teamScore: 17, opponentScore: 45 },
     ],
   },
 

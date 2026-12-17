@@ -48,10 +48,10 @@ const SEASON = {
   // archive if that's ever turned on here.
   year: 2027,
 
-  currentWeek: 18,
-  statusLine: "BOWL WEEK 3 (CFP SEMIFINALS)",
-  nextAdvanceAt: "2026-12-18T23:00:00-05:00",
-  nextAdvance: "Friday, December 18th — 11:00 PM EST",
+  currentWeek: 19,
+  statusLine: "BOWL WEEK 4 (NATIONAL CHAMPIONSHIP)",
+  nextAdvanceAt: "2026-12-17T23:00:00-05:00",
+  nextAdvance: "Thursday, December 17th — 11:00 PM EST",
 };
 
 /* ------------------------------------------------------------

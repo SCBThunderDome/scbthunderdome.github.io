@@ -147,7 +147,7 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Louisville", location: "vs", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 56, opponentScore: 7 },
       { week: 17, opponent: "Oklahoma", location: "vs", neutral: true, title: "Peach", round: "cfp-qf", teamScore: 59, opponentScore: 24 },
-      { week: 18, opponent: "UCLA", location: "vs", neutral: true, round: "cfp-sf" },
+      { week: 18, opponent: "UCLA", location: "vs", neutral: true, round: "cfp-sf", teamScore: 42, opponentScore: 56 },
     ],
   },
   {
@@ -386,7 +386,7 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "UCLA", location: "at", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 41, opponentScore: 31 },
       { week: 17, opponent: "Houston", location: "vs", neutral: true, title: "Rose", round: "cfp-qf", teamScore: 42, opponentScore: 14 },
-      { week: 18, opponent: "Notre Dame", location: "vs", neutral: true, round: "cfp-sf" },
+      { week: 18, opponent: "Notre Dame", location: "vs", neutral: true, round: "cfp-sf", teamScore: 17, opponentScore: 27 },
     ],
   },
   {
@@ -414,7 +414,8 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Wisconsin", location: "vs", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 31, opponentScore: 41 },
       { week: 17, opponent: "Louisville", location: "vs", neutral: true, title: "Fiesta", round: "cfp-qf", teamScore: 55, opponentScore: 21, sim: true },
-      { week: 18, opponent: "SMU", location: "at", neutral: true, round: "cfp-sf" },
+      { week: 18, opponent: "SMU", location: "at", neutral: true, round: "cfp-sf", teamScore: 56, opponentScore: 42 },
+      { week: 19, opponent: "Notre Dame", location: "vs", neutral: true, title: "National Championship", round: "cfp-nc" },
     ],
   },
 

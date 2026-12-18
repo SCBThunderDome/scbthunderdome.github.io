@@ -415,7 +415,7 @@ const TEAM_SCHEDULES = [
       { week: 15, opponent: "Wisconsin", location: "vs", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 31, opponentScore: 41 },
       { week: 17, opponent: "Louisville", location: "vs", neutral: true, title: "Fiesta", round: "cfp-qf", teamScore: 55, opponentScore: 21, sim: true },
       { week: 18, opponent: "SMU", location: "at", neutral: true, round: "cfp-sf", teamScore: 56, opponentScore: 42 },
-      { week: 19, opponent: "Notre Dame", location: "vs", neutral: true, title: "National Championship", round: "cfp-nc" },
+      { week: 19, opponent: "Notre Dame", location: "vs", neutral: true, title: "National Championship", round: "cfp-nc", teamScore: 28, opponentScore: 21 },
     ],
   },
 

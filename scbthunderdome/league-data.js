@@ -99,16 +99,13 @@ const LEAGUE_INFO = {
    ------------------------------------------------------------ */
 const COACHES = [
   { name: "Cros",    team: "Louisville",     conference: "ACC", color: "#CB3B47", twitch: "https://www.twitch.tv/rycr0sby",       espnId: "97" },
-  { name: "Danny",   team: "Tulane",         conference: "AAC", color: "#3AA9C9", twitch: "https://www.twitch.tv/sconebone06",    espnId: "2655" },  // espnId UNVERIFIED
   { name: "Trey",    team: "Oklahoma State", conference: "XII", color: "#E8703F", twitch: "https://www.twitch.tv/boogiewoogie_dude", espnId: "197" },  // espnId UNVERIFIED
   { name: "Andrew",  team: "SMU",            conference: "ACC", color: "#5A6FD1", twitch: "https://www.twitch.tv/ape8119",        espnId: "2567" },
-  { name: "Craig",   team: "Virginia",       conference: "ACC", color: "#E8703F", twitch: "https://www.twitch.tv/planetbouncy",   espnId: "258" },  // espnId UNVERIFIED
+  { name: "Craig",   team: "Sacramento State", conference: "MAC", color: "#043927", twitch: "https://www.twitch.tv/planetbouncy",   espnId: "16" },  // Moved from Virginia to Sacramento State for 2028 (gamertag planet907bouncy). espnId UNVERIFIED
   { name: "Elton",   team: "North Carolina", conference: "ACC", color: "#7BAFD4", twitch: "https://www.twitch.tv/dcgqmanoftheyear7", espnId: "153" },  // Moved from Virginia Tech to North Carolina for 2027 (gamertag EHDC12).
-  { name: "Jake",    team: "Kentucky",       conference: "SEC", color: "#4B7BD6", twitch: "https://www.twitch.tv/jakefols",       espnId: "96", active: false },  // Went inactive after Week 6 (2026-11-08); Kentucky is CPU from Week 7. espnId UNVERIFIED
   { name: "John",    team: "Arizona State",  conference: "XII", color: "#B5486B", twitch: "https://www.twitch.tv/backeru369",     espnId: "9" },  // "ASU" on the sheet; Arizona State confirmed by Josh. espnId UNVERIFIED
   { name: "Richard", team: "Houston",        conference: "XII", color: "#CB3B47", twitch: "https://www.twitch.tv/haveyoutriedrunning", espnId: "248" },  // espnId UNVERIFIED
   { name: "Toure",   team: "Colorado",       conference: "XII", color: "#CFB87C", twitch: "https://www.twitch.tv/psualum10",      espnId: "38" },
-  { name: "Traven",  team: "Missouri",       conference: "SEC", color: "#F5C542", twitch: "https://www.twitch.tv/travennn95",     espnId: "142", active: false },  // Went inactive after Week 13 (2026-12-02); Missouri is CPU from Week 14. espnId UNVERIFIED
   { name: "Tristan", team: "Wisconsin",      conference: "B1G", color: "#D63B45", twitch: "https://www.twitch.tv/tristanklinefelter", espnId: "275" },
   { name: "Zach",    team: "South Carolina", conference: "SEC", color: "#A6192E", twitch: "https://www.twitch.tv/coachlawless",   espnId: "2579" },
   /* Joined mid-Week 2, 2026-08-06. Goes by his gamertag rather than a
@@ -119,6 +116,11 @@ const COACHES = [
      "Cammo". Cammo has no twitch link yet. */
   { name: "Larry",   team: "San Diego State", conference: "PAC", color: "#A6192E", twitch: "https://www.twitch.tv/delgadodecortho", espnId: "21" },
   { name: "Cammo",   team: "Memphis",        conference: "AAC", color: "#003087", espnId: "235" },
+  /* Joined for 2028. No first names or Discord IDs yet, so they go by
+     gamertag; add them to tools/config.json under these names for
+     Discord pings. No twitch links yet. */
+  { name: "TB_Aristotle34", team: "California", conference: "ACC", color: "#FDB515", espnId: "25" },
+  { name: "StrawDawg17",    team: "Boise State", conference: "PAC", color: "#0033A0", espnId: "68" },
 ];
 
 /* ------------------------------------------------------------

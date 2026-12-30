@@ -36,4 +36,35 @@
    Shape:
      { week: 0, teams: [{ rank: 1, team: "Georgia", record: "0-0" }, ...] }
    ------------------------------------------------------------ */
-const TOP25 = [];
+const TOP25 = [
+  {
+    week: 0,
+    teams: [
+      { rank: 1, team: "UCLA", record: "0-0" },
+      { rank: 2, team: "Notre Dame", record: "0-0" },
+      { rank: 3, team: "Wisconsin", record: "0-0" },
+      { rank: 4, team: "SMU", record: "1-0" },
+      { rank: 5, team: "Oklahoma", record: "0-0" },
+      { rank: 6, team: "LSU", record: "0-0" },
+      { rank: 7, team: "South Carolina", record: "0-0" },
+      { rank: 8, team: "Ohio State", record: "0-0" },
+      { rank: 9, team: "Louisville", record: "0-0" },
+      { rank: 10, team: "Michigan", record: "0-0" },
+      { rank: 11, team: "Houston", record: "0-0" },
+      { rank: 12, team: "Colorado", record: "0-0" },
+      { rank: 13, team: "Oklahoma State", record: "0-0" },
+      { rank: 14, team: "Arizona State", record: "0-0" },
+      { rank: 15, team: "Alabama", record: "0-0" },
+      { rank: 16, team: "Oregon", record: "0-0" },
+      { rank: 17, team: "Texas", record: "0-0" },
+      { rank: 18, team: "Penn State", record: "0-0" },
+      { rank: 19, team: "Wake Forest", record: "0-0" },
+      { rank: 20, team: "Auburn", record: "0-0" },
+      { rank: 21, team: "Tennessee", record: "0-0" },
+      { rank: 22, team: "Texas Tech", record: "0-0" },
+      { rank: 23, team: "Memphis", record: "0-0" },
+      { rank: 24, team: "Tulane", record: "0-0" },
+      { rank: 25, team: "Florida", record: "0-0" },
+    ],
+  },
+];

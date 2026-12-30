@@ -86,7 +86,7 @@
 const TEAM_SCHEDULES = [
   /* ---------------------------- ACC ---------------------------- */
   {
-    /* TB_Aristotle34 took over California for 2028. */
+    /* Danny (TB_Aristotle34) moved from Tulane to California for 2028. */
     team: "California",
     conference: "ACC",
     weeks: [

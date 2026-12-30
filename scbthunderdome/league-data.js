@@ -99,6 +99,7 @@ const LEAGUE_INFO = {
    ------------------------------------------------------------ */
 const COACHES = [
   { name: "Cros",    team: "Louisville",     conference: "ACC", color: "#CB3B47", twitch: "https://www.twitch.tv/rycr0sby",       espnId: "97" },
+  { name: "Danny",   team: "California",     conference: "ACC", color: "#FDB515", twitch: "https://www.twitch.tv/sconebone06",    espnId: "25" },  // Moved from Tulane to California for 2028 (gamertag TB_Aristotle34).
   { name: "Trey",    team: "Oklahoma State", conference: "XII", color: "#E8703F", twitch: "https://www.twitch.tv/boogiewoogie_dude", espnId: "197" },  // espnId UNVERIFIED
   { name: "Andrew",  team: "SMU",            conference: "ACC", color: "#5A6FD1", twitch: "https://www.twitch.tv/ape8119",        espnId: "2567" },
   { name: "Craig",   team: "Sacramento State", conference: "MAC", color: "#043927", twitch: "https://www.twitch.tv/planetbouncy",   espnId: "16" },  // Moved from Virginia to Sacramento State for 2028 (gamertag planet907bouncy). espnId UNVERIFIED
@@ -116,10 +117,9 @@ const COACHES = [
      "Cammo". Cammo has no twitch link yet. */
   { name: "Larry",   team: "San Diego State", conference: "PAC", color: "#A6192E", twitch: "https://www.twitch.tv/delgadodecortho", espnId: "21" },
   { name: "Cammo",   team: "Memphis",        conference: "AAC", color: "#003087", espnId: "235" },
-  /* Joined for 2028. No first names or Discord IDs yet, so they go by
-     gamertag; add them to tools/config.json under these names for
-     Discord pings. No twitch links yet. */
-  { name: "TB_Aristotle34", team: "California", conference: "ACC", color: "#FDB515", espnId: "25" },
+  /* Joined for 2028. No first name or Discord ID yet, so he goes by
+     gamertag; add him to tools/config.json under this name for
+     Discord pings. No twitch link yet. */
   { name: "StrawDawg17",    team: "Boise State", conference: "PAC", color: "#0033A0", espnId: "68" },
 ];
 

@@ -90,7 +90,7 @@ const TEAM_SCHEDULES = [
     team: "California",
     conference: "ACC",
     weeks: [
-      { week: 0, opponent: "UCLA", location: "vs" },
+      { week: 0, opponent: "UCLA", location: "vs", teamScore: 3, opponentScore: 42 },
       { week: 1, note: "BYE" },
       { week: 2, opponent: "San Jose State", location: "vs" },
       { week: 3, opponent: "Minnesota", location: "at" },
@@ -291,7 +291,7 @@ const TEAM_SCHEDULES = [
     team: "UCLA",
     conference: "B1G",
     weeks: [
-      { week: 0, opponent: "California", location: "at" },
+      { week: 0, opponent: "California", location: "at", teamScore: 42, opponentScore: 3 },
       { week: 1, opponent: "Hawai'i", location: "vs" },
       { week: 2, opponent: "Washington", location: "at" },
       { week: 3, note: "BYE" },
